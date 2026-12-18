@@ -6,13 +6,13 @@ I'm looking for **software development and QA automation co-ops**. I also take o
 
 ## 🎬 From browser clicks to a marketing video
 
-[![Split Check demo showing the tip slider and the total rounding to $26 per person](https://raw.githubusercontent.com/VanshPatelDev/free-ai-marketing-video-generation/main/docs/split-check.webp)](https://github.com/VanshPatelDev/free-ai-marketing-video-generation#-see-it-in-action)
+[![Split Check demo showing the tip slider and the total rounding to $26 per person](https://raw.githubusercontent.com/VanshPatelDev/free-ai-marketing-video-generation/main/docs/split-check.webp)](https://github.com/VanshPatelDev/free-ai-marketing-video-generation/raw/refs/heads/main/docs/split-check.mp4)
 
 **[Free AI Marketing Video Generation](https://github.com/VanshPatelDev/free-ai-marketing-video-generation)** turns a real website or recording into a captioned video. Its companion tool checks the same page for layout and accessibility problems.
 
 My favourite test moves the calculator's tip slider to 20% and checks that the bill reaches **$103.70**. A second click rounds it up so four friends pay **$26 each**. I check the exact number of cents so a rounding error can’t hide behind a working button.
 
-[Try the prompts](https://github.com/VanshPatelDev/free-ai-marketing-video-generation#copy-a-prompt) · [Watch the phone demo](https://github.com/VanshPatelDev/free-ai-marketing-video-generation/raw/refs/heads/main/docs/phone-demo.mp4) · [See the tests](https://github.com/VanshPatelDev/free-ai-marketing-video-generation/actions/workflows/verify.yml)
+[Install the video skill](https://github.com/VanshPatelDev/free-ai-marketing-video-generation#install) · [Watch the phone demo](https://github.com/VanshPatelDev/free-ai-marketing-video-generation/raw/refs/heads/main/docs/phone-demo.mp4) · [See the tests](https://github.com/VanshPatelDev/free-ai-marketing-video-generation/actions/workflows/verify.yml)
 
 ## 🛠️ More of my work
 
